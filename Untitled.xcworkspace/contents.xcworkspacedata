@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "group:jellyfin-openapi-stable.json">
+   </FileRef>
+   <Group
+      location = "group:Apps"
+      name = "Apps">
+      <FileRef
+         location = "group:MyApp/MyApp.xcodeproj">
+      </FileRef>
+   </Group>
+   <Group
+      location = "group:Packages"
+      name = "Packages">
+      <FileRef
+         location = "group:Debug">
+      </FileRef>
+      <FileRef
+         location = "group:DesignSystem">
+      </FileRef>
+      <FileRef
+         location = "group:Adapters">
+      </FileRef>
+      <FileRef
+         location = "group:LocalStorage">
+      </FileRef>
+      <FileRef
+         location = "group:Entities">
+      </FileRef>
+      <FileRef
+         location = "group:Core">
+      </FileRef>
+   </Group>
+</Workspace>
