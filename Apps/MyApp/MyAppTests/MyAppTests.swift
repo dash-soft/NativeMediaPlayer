@@ -1,18 +1,12 @@
-//
-//  MyAppTests.swift
-//  MyAppTests
-//
-//  Created by Julian Richter on 03.04.26.
-//
+// I am the app test placeholder.
+// Empty tests are not useful, but at least I am honest about being a stub.
 
 import Testing
 
 struct MyAppTests {
 
     @Test func example() async throws {
-        // Write your test here and use APIs like `#expect(...)` to check expected conditions.
-        // Swift Testing Documentation
-        // https://developer.apple.com/documentation/testing
+        // I need a real assertion here once the app has behavior worth defending.
     }
 
 }

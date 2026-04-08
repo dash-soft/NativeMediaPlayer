@@ -1,22 +1,31 @@
 // swift-tools-version: 6.3
-// The swift-tools-version declares the minimum version of Swift required to build this package.
+// I require Swift 6.3 because package metadata should be exact, not hand-wavy.
 
 import PackageDescription
 
+// I define the LocalStorage package and keep the manifest as plain as the persistence layer should be.
 let package = Package(
     name: "LocalStorage",
+    platforms: [
+        .iOS(.v17),
+        .macOS(.v14),
+        .tvOS(.v17),
+    ],
     products: [
-        // Products define the executables and libraries a package produces, making them visible to other packages.
+        // I expose one library because storage glue does not need extra ceremony.
         .library(
             name: "LocalStorage",
             targets: ["LocalStorage"]
         ),
     ],
+    dependencies: [
+        .package(path: "../Entities"),
+    ],
     targets: [
-        // Targets are the basic building blocks of a package, defining a module or a test suite.
-        // Targets can depend on other targets in this package and products from dependencies.
+        // I split the runtime target from the test target because that separation is not optional theater.
         .target(
-            name: "LocalStorage"
+            name: "LocalStorage",
+            dependencies: ["Entities"]
         ),
         .testTarget(
             name: "LocalStorageTests",

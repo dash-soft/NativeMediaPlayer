@@ -1,9 +1,5 @@
-//
-//  MyAppUITestsLaunchTests.swift
-//  MyAppUITests
-//
-//  Created by Julian Richter on 03.04.26.
-//
+// I am the launch test shell.
+// Screenshot capture is useful when it tells you something, not when it becomes ritual.
 
 import XCTest
 
@@ -22,11 +18,7 @@ final class MyAppUITestsLaunchTests: XCTestCase {
         let app = XCUIApplication()
         app.launch()
 
-        // Insert steps here to perform after app launch but before taking a screenshot,
-        // such as logging into a test account or navigating somewhere in the app
-        // XCUIAutomation Documentation
-        // https://developer.apple.com/documentation/xcuiautomation
-
+        // I should do deterministic pre-screenshot navigation here once the launch flow is real.
         let attachment = XCTAttachment(screenshot: app.screenshot())
         attachment.name = "Launch Screen"
         attachment.lifetime = .keepAlways

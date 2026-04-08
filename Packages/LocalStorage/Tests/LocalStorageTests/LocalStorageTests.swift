@@ -1,8 +1,9 @@
+// I am the local storage test placeholder.
+// Persistence bugs are nasty, so I should eventually earn my keep.
+
 import Testing
 @testable import LocalStorage
 
 @Test func example() async throws {
-    // Write your test here and use APIs like `#expect(...)` to check expected conditions.
-    // Swift Testing Documentation
-    // https://developer.apple.com/documentation/testing
+    // I need real storage assertions when the persistence layer does more than exist.
 }

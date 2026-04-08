@@ -1,8 +1,9 @@
+// I am the Entities test placeholder.
+// Pure models usually need fewer tests, but zero is still a suspiciously round number.
+
 import Testing
 @testable import Entities
 
 @Test func example() async throws {
-    // Write your test here and use APIs like `#expect(...)` to check expected conditions.
-    // Swift Testing Documentation
-    // https://developer.apple.com/documentation/testing
+    // I need invariants here if these models grow behavior beyond plain data.
 }

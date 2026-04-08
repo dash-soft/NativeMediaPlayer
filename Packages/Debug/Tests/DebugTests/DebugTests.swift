@@ -1,8 +1,9 @@
+// I am the Debug package test placeholder.
+// A test file with no assertions is decorative, not protective.
+
 import Testing
 @testable import Debug
 
 @Test func example() async throws {
-    // Write your test here and use APIs like `#expect(...)` to check expected conditions.
-    // Swift Testing Documentation
-    // https://developer.apple.com/documentation/testing
+    // I need to become an actual test when the package has logic worth pinning down.
 }

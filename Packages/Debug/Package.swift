@@ -1,22 +1,32 @@
 // swift-tools-version: 6.3
-// The swift-tools-version declares the minimum version of Swift required to build this package.
+// I require Swift 6.3 because manifest drift is dumb and avoidable.
 
 import PackageDescription
 
+// I define the Debug package and wire only the dependencies it actually needs.
 let package = Package(
     name: "Debug",
+    platforms: [
+        .iOS(.v17),
+        .macOS(.v14),
+        .tvOS(.v17),
+    ],
     products: [
-        // Products define the executables and libraries a package produces, making them visible to other packages.
+        // I expose one library because this package is support code, not a theme park.
         .library(
             name: "Debug",
             targets: ["Debug"]
         ),
     ],
+    dependencies: [
+        .package(path: "../Entities"),
+        .package(path: "../LocalStorage"),
+    ],
     targets: [
-        // Targets are the basic building blocks of a package, defining a module or a test suite.
-        // Targets can depend on other targets in this package and products from dependencies.
+        // I keep the package layout obvious: one target for code, one for tests.
         .target(
-            name: "Debug"
+            name: "Debug",
+            dependencies: ["Entities", "LocalStorage"]
         ),
         .testTarget(
             name: "DebugTests",

@@ -15,6 +15,9 @@
       location = "group:Packages"
       name = "Packages">
       <FileRef
+         location = "group:Keychain">
+      </FileRef>
+      <FileRef
          location = "group:Debug">
       </FileRef>
       <FileRef

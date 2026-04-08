@@ -1,2 +1,2 @@
-// The Swift Programming Language
-// https://docs.swift.org/swift-book
+// I mark the Entities package.
+// The real work is in the models; I just keep the package grounded.

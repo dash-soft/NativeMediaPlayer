@@ -1,22 +1,31 @@
 // swift-tools-version: 6.3
-// The swift-tools-version declares the minimum version of Swift required to build this package.
+// I require Swift 6.3 because the manifest should tell the truth about the toolchain.
 
 import PackageDescription
 
+// I define the Adapters package and keep the dependency graph honest.
 let package = Package(
     name: "Adapters",
+    platforms: [
+        .iOS(.v17),
+        .macOS(.v14),
+        .tvOS(.v17),
+    ],
     products: [
-        // Products define the executables and libraries a package produces, making them visible to other packages.
+        // I expose one library because adapter boundaries should stay boring and clear.
         .library(
             name: "Adapters",
             targets: ["Adapters"]
         ),
     ],
+    dependencies: [
+        .package(path: "../Entities"),
+    ],
     targets: [
-        // Targets are the basic building blocks of a package, defining a module or a test suite.
-        // Targets can depend on other targets in this package and products from dependencies.
+        // I keep production code and tests in separate targets like a civilized package.
         .target(
-            name: "Adapters"
+            name: "Adapters",
+            dependencies: ["Entities"]
         ),
         .testTarget(
             name: "AdaptersTests",

@@ -1,8 +1,9 @@
+// I am the adapter test placeholder.
+// Boundary code deserves tests eventually, because integration bugs are never cute.
+
 import Testing
 @testable import Adapters
 
 @Test func example() async throws {
-    // Write your test here and use APIs like `#expect(...)` to check expected conditions.
-    // Swift Testing Documentation
-    // https://developer.apple.com/documentation/testing
+    // I should become a real test once networking stops being theoretical.
 }
